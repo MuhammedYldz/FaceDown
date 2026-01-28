@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "FaceDown",
+    "slug": "facedown",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMotionUsageDescription": "FaceDown uses motion sensors to detect when your phone is placed face-down for focus sessions."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.yourname.facedown",
+      "permissions": ["android.permission.VIBRATE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-router",
+      "expo-sensors",
+      [
+        "expo-brightness",
+        {
+          "isAndroidWriteSettingsPermission": true
+        }
+      ]
+    ]
+  }
+}
